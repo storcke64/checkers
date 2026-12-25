@@ -1,0 +1,10 @@
+[Application]
+name=com.storcke.checkers
+runtime=org.gnome.Platform/x86_64/51
+sdk=org.gnome.Sdk/x86_64/51
+command=royal-checkers
+
+[Context]
+shared=ipc;
+sockets=x11;wayland;pulseaudio;fallback-x11;
+devices=dri;

@@ -1,0 +1,6 @@
+<!-- com.storcke.checkers.svg - Vector icon for Royal Heirloom Checkers -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="32" fill="#3b1d12"/>
+  <circle cx="96" cy="96" r="44" fill="#b91c1c"/>
+  <circle cx="160" cy="160" r="44" fill="#f5ead6"/>
+</svg>

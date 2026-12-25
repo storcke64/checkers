@@ -1,0 +1,36 @@
+{
+  "app-id": "com.storcke.checkers",
+  "runtime": "org.gnome.Platform",
+  "runtime-version": "51",
+  "sdk": "org.gnome.Sdk",
+  "command": "royal-checkers",
+  "finish-args": [
+    "--share=ipc",
+    "--socket=wayland",
+    "--socket=fallback-x11",
+    "--socket=pulseaudio",
+    "--device=dri"
+  ],
+  "modules": [
+    {
+      "name": "royal-checkers",
+      "buildsystem": "simple",
+      "build-commands": [
+        "mkdir -p /app/bin",
+        "install -Dm644 index.html /app/share/royal-checkers/index.html",
+        "install -Dm755 royal_checkers.py /app/share/royal-checkers/royal_checkers.py",
+        "printf '#!/bin/sh\\nexec python3 /app/share/royal-checkers/royal_checkers.py \"$@\"\\n' > /app/bin/royal-checkers",
+        "chmod +x /app/bin/royal-checkers",
+        "install -Dm644 com.storcke.checkers.desktop /app/share/applications/com.storcke.checkers.desktop",
+        "install -Dm644 com.storcke.checkers.png /app/share/royal-checkers/com.storcke.checkers.png",
+        "install -Dm644 com.storcke.checkers.png /app/share/icons/hicolor/512x512/apps/com.storcke.checkers.png"
+      ],
+      "sources": [
+        { "type": "file", "path": "index.html" },
+        { "type": "file", "path": "royal_checkers.py" },
+        { "type": "file", "path": "com.storcke.checkers.desktop" },
+        { "type": "file", "path": "com.storcke.checkers.png" }
+      ]
+    }
+  ]
+}

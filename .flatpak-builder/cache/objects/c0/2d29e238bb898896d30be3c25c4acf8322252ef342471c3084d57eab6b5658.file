@@ -1,0 +1,50 @@
+{
+  "id" : "com.storcke.checkers",
+  "runtime" : "org.gnome.Platform",
+  "runtime-version" : "47",
+  "runtime-commit" : "7d00756d7d5f6397c54f09ac69521991cff9e40a31e6eca6bf61ae9864149380",
+  "sdk" : "org.gnome.Sdk",
+  "sdk-commit" : "fb298c9ea35750b1037f755885076d16ffeed5462b4cee83705b6007474b0307",
+  "command" : "royal-checkers",
+  "modules" : [
+    {
+      "name" : "royal-checkers",
+      "buildsystem" : "simple",
+      "sources" : [
+        {
+          "path" : "index.html",
+          "type" : "file"
+        },
+        {
+          "path" : "royal_checkers.py",
+          "type" : "file"
+        },
+        {
+          "path" : "com.storcke.checkers.desktop",
+          "type" : "file"
+        },
+        {
+          "path" : "com.storcke.checkers.svg",
+          "type" : "file"
+        }
+      ],
+      "build-commands" : [
+        "mkdir -p /app/bin",
+        "install -Dm644 index.html /app/share/royal-checkers/index.html",
+        "install -Dm755 royal_checkers.py /app/share/royal-checkers/royal_checkers.py",
+        "printf '#!/bin/sh\\nexec python3 /app/share/royal-checkers/royal_checkers.py \"$@\"\\n' > /app/bin/royal-checkers",
+        "chmod +x /app/bin/royal-checkers",
+        "install -Dm644 com.storcke.checkers.desktop /app/share/applications/com.storcke.checkers.desktop",
+        "install -Dm644 com.storcke.checkers.svg /app/share/icons/hicolor/scalable/apps/com.storcke.checkers.svg"
+      ]
+    }
+  ],
+  "finish-args" : [
+    "--share=ipc",
+    "--socket=wayland",
+    "--socket=fallback-x11",
+    "--socket=pulseaudio",
+    "--device=dri"
+  ],
+  "source-date-epoch" : 1797799170
+}

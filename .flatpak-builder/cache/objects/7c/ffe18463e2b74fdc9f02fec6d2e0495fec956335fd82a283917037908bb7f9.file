@@ -1,0 +1,2 @@
+#!/bin/sh
+exec python3 /app/share/royal-checkers/royal_checkers.py "$@"
