@@ -1,8 +1,0 @@
-[Desktop Entry]
-Type=Application
-Name=Royal Heirloom Checkers
-Comment=Standalone HTML5 Checkers Game
-Exec=royal-checkers
-Icon=com.storcke.checkers
-Categories=Game;BoardGame;
-Terminal=false

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Royal Heirloom Checkers AppStream Metadata - By Antonio Storcke -->
+<component type="desktop-application">
+  <id>io.github.storcke64.checkers</id>
+  <name>Royal Heirloom Checkers</name>
+  <summary>Classic checkers game for the desktop</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="io.github.storcke64">
+    <name>Antonio Storcke</name>
+  </developer>
+  <description>
+    <p>Royal Heirloom Checkers is a lightweight, browser-based checkers (draughts) game packaged natively for Linux via Flatpak.</p>
+  </description>
+  <launchable type="desktop-id">io.github.storcke64.checkers.desktop</launchable>
+  <url type="homepage">https://github.com/storcke64/checkers-flatpak</url>
+  <url type="bugtracker">https://github.com/storcke64/checkers-flatpak/issues</url>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="1.0.0" date="2026-12-25">
+      <description>
+        <p>Initial release of Royal Heirloom Checkers.</p>
+      </description>
+    </release>
+  </releases>
+</component>

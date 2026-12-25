@@ -1,0 +1,10 @@
+# Royal Heirloom Checkers Desktop Entry - By Antonio Storcke
+[Desktop Entry]
+Name=Royal Heirloom Checkers
+Comment=Classic checkers game for the desktop
+Exec=royal-checkers
+Icon=io.github.storcke64.checkers
+Terminal=false
+Type=Application
+Categories=Game;BoardGame;
+StartupNotify=true
