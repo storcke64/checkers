@@ -13,8 +13,8 @@
     <p>Royal Heirloom Checkers is a lightweight, browser-based checkers (draughts) game packaged natively for Linux via Flatpak.</p>
   </description>
   <launchable type="desktop-id">io.github.storcke64.checkers.desktop</launchable>
-  <url type="homepage">https://github.com/storcke64/checkers-flatpak</url>
-  <url type="bugtracker">https://github.com/storcke64/checkers-flatpak/issues</url>
+  <url type="homepage">https://github.com/storcke64/checkers</url>
+  <url type="bugtracker">https://github.com/storcke64/checkers/issues</url>
   <content_rating type="oars-1.1" />
   <releases>
     <release version="1.0.0" date="2026-12-25">
